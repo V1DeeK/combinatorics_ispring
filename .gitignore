@@ -1,0 +1,16 @@
+# Сборка CMake / CLion
+cmake-build-debug/
+cmake-build-release/
+out/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Исполняемые и объектные файлы
+*.o
+*.out
+lab_1
+lab_1_tests
