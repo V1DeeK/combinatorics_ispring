@@ -1,3 +1,6 @@
+# Не пушить в репозиторий
+README.md
+
 # Сборка CMake / CLion
 cmake-build-debug/
 cmake-build-release/
